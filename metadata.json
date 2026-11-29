@@ -1,0 +1,6 @@
+{
+  "name": "BIZI Déménagement",
+  "description": "Déménagement résidentiel et longue distance à Gatineau, en Outaouais et partout au Québec et en Ontario.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
